@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.pytest_cache/
+# Only the top-level runtime folders. app/scraper/data holds the company lists and must be committed.
+/data/
+/logs/
+.DS_Store
+.claude/
+.gstack/
+*.log
